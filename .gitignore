@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env*
+!.env.example
+.vercel
+.claude/
+# Leopards' own API documentation is theirs to distribute, not ours.
+*.pdf
+.DS_Store
